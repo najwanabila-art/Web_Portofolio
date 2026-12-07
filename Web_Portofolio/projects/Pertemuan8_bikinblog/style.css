@@ -1,0 +1,63 @@
+/* halaman */
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    background-color: darkgray;
+}
+
+/* header */
+header {
+    background-color: rgb(130, 12, 61);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* menu */
+nav {
+    background-color: rgb(185, 43, 130);
+    padding: 10px;
+    text-align: center;
+    color: aliceblue;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline;
+    margin: 15px;
+}
+
+/* main */
+main {
+    margin: 20px;
+}
+
+section {
+    background-color: beige;
+    padding: 20px;
+}
+
+/* form */
+input,select,textarea {
+    padding: 5px;
+    margin-top: 8px;
+}
+
+/* button */
+button {
+    padding: 8px 15px;
+    background-color: rgb(185, 43, 130);
+    color: beige;
+}
+
+/* footer */
+footer {
+    background-color: rgb(185, 43, 130);
+    padding: 10px;
+    color: beige;
+    text-align: center;
+    margin-top: 20px;
+}

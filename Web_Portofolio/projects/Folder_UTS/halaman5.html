@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--header-->
+    <header>
+        <h1>Pusat Informasi Pariwisata Daerah</h1>
+    </header>
+    <!--navbar-->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="halaman2.html">Pemandu Wisata</a>
+        <a href="halaman3.html">Jadwal</a>
+        <a href="halaman4.html">Galeri</a>
+        <a href="halaman5.html">Pemesanan</a>
+    </nav>
+    <main>
+        <form>
+        <section>
+            <h2>Form Pemesanan</h2>
+            <label>Nama Lengkap :</label>
+            <input type="text" name="nama" placeholder="Masukan Nama Anda" required>
+            <br>
+            <br>
+            <label>Identitas :</label>
+            <input type="text" name="nama" placeholder="Masukan Indentitas Anda" required>
+            <br>
+            <label>Email :</label>
+            <input type="email" name="email" placeholder="Masukan Email Anda" required>
+            <br>
+            <label>Nomor Telpon</label>
+            <input type="text" name="nama" placeholder="Masukan Nomor Telpon Anda" required>
+            <br>
+            <label>Gender :</label>
+            <input type="radio" name="gender"
+            value="laki-laki">Laki-laki
+            <input type="radio" name="gender"
+            value="perempuan">Perempuan
+            <br>
+
+            <label>Nomor Telpon</label>
+            <input type="text" name="nama" placeholder="Masukan Nomor Telpon Anda" required>
+            <br>
+            <label>Pilih Tiket :</label>
+            <select name="pilih_tiket">
+                <option value="">---Pilih Tiket---</option>
+                <option value="Tur Pantai dan sunset">Tur Pantai dan sunset</option>
+                <option value="Wisata kuliner pesisir">Wisata kuliner pesisir</option>
+                <option value="Wisata sejarah kota">Wisata sejarah kota</option>
+                <option value="Ekplorasi Air Terjun">Ekplorasi Air Terjun</option>
+            <br>
+            <br>
+            <label>Jumlah Peserta</label>
+            <input type="text" name="Jumlah_peserta" placeholder="Masukan jumlah peserta" required>
+            <br>
+            <label>Tanggal Kunjungan :</label>
+            <input type="date" name="tanggal_kunjungan">
+            <br>
+                 <label>Catatan atau Kebutuhan :</label>
+                 <textarea name="catatan" rows="4" cols="30"
+                 placeholder="Masukan catatan anda"></textarea>
+                 <br>
+                 <br>
+                 <button type="submit">Pesan</button>
+            </select>
+        </section>
+        </form>
+    </main>
+</body>
+</html>

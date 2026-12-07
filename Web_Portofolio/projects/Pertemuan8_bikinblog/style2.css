@@ -1,0 +1,98 @@
+/* halaman */
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    background-color: darkgray;
+}
+
+/* header */
+header {
+    background-color: rgb(130, 12, 61);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* menu */
+nav {
+    background-color: rgb(209, 65, 178);
+    padding: 10px;
+    text-align: center;
+    color: aliceblue;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline;
+    margin: 15px;
+}
+
+/* main */
+main {
+    margin: 20px;
+}
+
+section {
+    background-color: beige;
+    padding: 20px;
+}
+
+/* form */
+input,select,textarea {
+    padding: 5px;
+    margin-top: 8px;
+}
+
+/* button */
+button {
+    padding: 8px 15px;
+    background-color: rgb(168, 38, 100);
+    color: beige;
+}
+
+/* footer */
+footer {
+    background-color: rgb(168, 38, 100);
+    padding: 10px;
+    color: beige;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* profil */
+.profil {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.foto-profil {
+    border: 4px solid rgb(168, 38, 100);
+    border-radius: 50%;
+    object-fit: cover;
+    height: 150px;
+    background-color: lightgray;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 8px 15px;
+    border: 1px solid rgb(168, 38, 100);
+    text-align: left;
+}
+
+th {
+    background-color: rgb(168, 38, 100);
+    color: beige;
+}
+
+.tentang {
+    margin-top: 20px;
+}

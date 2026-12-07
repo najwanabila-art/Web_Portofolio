@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Website Pendaftaran Mahasiswa</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="pendaftaran.html">Pendaftran</a></li>
+        </ul>
+    </nav>
+    <main>
+        <form>
+        <section>
+            <h2>Form Pendaftaran</h2>
+            <!--type text-->
+            <label>Nama :</label>
+            <input type="text" name="nama" placeholder="Masukan Nama Anda" required>
+            <br>
+            <!--email-->
+            <label>Email :</label>
+            <input type="email" name="email" placeholder="Masukan Email Anda" required>
+            <br>
+            <!--password-->
+            <label>Password :</label>
+            <input type="password" name="pass" placeholder="Masukan Password Anda" required>
+            <br>
+            <!--Date-->
+            <label>Tanggal Lahir :</label>
+            <input type="date" name="tanggal_lahir">
+            <br>
+            <!--time-->
+            <label>Waktu Daftar :</label>
+            <input type="time" name="waktu">
+            <br>
+            <!--upload-->
+            <label>Upload Profil :</label>
+            <input type="file" name="profil">
+            <br>
+            <!--radio button-->
+            <label>Gender :</label>
+            <input type="radio" name="gender"
+            value="laki-laki">Laki-laki
+            <input type="radio" name="gender"
+            value="perempuan">Perempuan
+            <br>
+
+            <!--option/dropdown-->
+            <label>Program Studi :</label>
+            <select name="program_studi">
+                <option value="">---Program Studi---</option>
+                <option value="sistem_informasi">Sistem Informasi</option>
+                <option value="sistem_komputer">Sistem Komputer</option>
+                <option value="manajemen">Manajemen</option>
+                <br>
+                <br>
+                <!--checkbox-->
+                <label>Minat :</label>
+                <input type="checkbox" name="minat"
+                 value="UI/UX">UI/UX
+                 <input type="checkbox" name="minat"
+                 value="Front End">Front End
+                 <input type="checkbox" name="minat"
+                 value="Back End">Back End
+                 <br>
+                 <br>
+                 <!--textarea-->
+                 <label>Alamat :</label>
+                 <textarea name="alamat" rows="4" cols="30"
+                 placeholder="Masukan Alamat Anda"></textarea>
+                 <br>
+                 <br>
+                 <button type="submit">Simpan</button>
+                 <button type="reset">Reset</button>
+            </select>
+        </section>
+        </form>
+    </main>
+    <footer></footer>
+</body>
+</html>
